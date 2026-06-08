@@ -1,0 +1,13 @@
+{
+  "name": "website-link-extractor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Cloudflare Workers website link extractor that shows direct links by category with copy-ready output and translation support.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}

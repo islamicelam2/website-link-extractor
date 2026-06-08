@@ -1,0 +1,11 @@
+Manual redeploy commands:
+
+npm install
+npx wrangler login
+npm run deploy
+
+Health check after deploy:
+https://YOUR_WORKER_URL/api/health
+
+Expected result:
+{"ok":true,"app":"Website Link Extractor","version":"2.0-fixed-api"}

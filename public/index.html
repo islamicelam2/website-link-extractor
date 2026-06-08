@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Website Link Extractor - Free Website Link Checker Tool</title>
+  <meta name="description" content="Free Website Link Extractor to find internal links, external links, redirect links, feed links, social media links, emails, contact pages, and policy pages from any website." />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="badge">Free Cloudflare Workers Tool</div>
+      <h1>Website Link Extractor</h1>
+      <p>Paste a website URL and get direct copy-ready links: internal links, external links, redirects, feeds, social profiles, emails, contact links, policy links, sitemap links, and broken links.</p>
+
+      <form id="scanForm" class="scan-box">
+        <input id="urlInput" type="url" placeholder="https://example.com" autocomplete="url" required />
+        <button id="scanButton" type="submit">Scan Website</button>
+      </form>
+      <div class="note">This tool shows direct links, not only counts. Backlink data requires an external backlink API.</div>
+    </section>
+
+    <section id="statusBox" class="status hidden"></section>
+
+    <section id="results" class="results hidden">
+      <div class="topbar">
+        <div>
+          <div class="eyebrow">Scan Report</div>
+          <h2 id="reportTitle">Results</h2>
+          <p id="reportMeta"></p>
+        </div>
+        <div class="actions">
+          <button id="copyReportBtn" type="button">Copy Full Report</button>
+          <button id="downloadCsvBtn" type="button">Download CSV</button>
+          <button id="downloadJsonBtn" type="button">Download JSON</button>
+        </div>
+      </div>
+
+      <div id="summaryGrid" class="summary-grid"></div>
+
+      <section class="translation-card">
+        <div>
+          <h3>Translate Output</h3>
+          <p>Select a language and open the full scan report in Google Translate. No API key is required.</p>
+        </div>
+        <div class="translation-controls">
+          <select id="languageSelect">
+            <option value="bn">Bangla</option>
+            <option value="hi">Hindi</option>
+            <option value="ur">Urdu</option>
+            <option value="ar">Arabic</option>
+            <option value="fr">French</option>
+            <option value="es">Spanish</option>
+            <option value="de">German</option>
+            <option value="it">Italian</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="zh-CN">Chinese</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="tr">Turkish</option>
+            <option value="id">Indonesian</option>
+          </select>
+          <input id="customLang" placeholder="Optional language code, e.g. en, bn, fr" />
+          <button id="translateBtn" type="button">Translate Report</button>
+        </div>
+      </section>
+
+      <section id="warningBox" class="warning-box hidden"></section>
+
+      <nav id="tabs" class="tabs"></nav>
+
+      <section class="filter-row">
+        <input id="filterInput" placeholder="Filter visible links..." />
+        <button id="copyVisibleBtn" type="button">Copy Visible Links</button>
+      </section>
+
+      <section id="linkPanel" class="link-panel"></section>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
